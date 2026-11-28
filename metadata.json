@@ -1,0 +1,6 @@
+{
+  "name": "ڕووخسارناس | Face ID Attendance",
+  "description": "سیستەمی زیرەکی تۆمارکردنی ئامادەبوونی قوتابیان لە ڕێگەی ناسینەوەی ڕووخسار (Face ID) — Bilingual Kurdish & English Smart Student Attendance System",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
